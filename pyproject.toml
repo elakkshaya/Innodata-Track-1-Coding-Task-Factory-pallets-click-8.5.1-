@@ -1,0 +1,16 @@
+[project]
+name = "innodata-task-factory"
+version = "1.0.0"
+description = "Track 1 coding task factory: repo @ verified commit -> validated Harbor 0.25 feature tasks"
+requires-python = ">=3.11"
+dependencies = []          # pipeline is stdlib-only; Harbor is only needed for lint/official runs
+
+[project.optional-dependencies]
+harbor = ["harbor==0.25.*"]
+dev = ["pytest==9.0.2"]
+
+[project.scripts]
+taskfactory = "taskfactory.cli:main"
+
+[tool.setuptools]
+packages = ["taskfactory"]
